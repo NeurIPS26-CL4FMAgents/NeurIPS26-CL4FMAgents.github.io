@@ -252,6 +252,43 @@
             border-bottom: 1px solid #eee;
         }
 
+        /* Oral Sessions */
+        .oral-session {
+            margin: 1.75rem 0;
+            padding: 1.1rem 1.25rem;
+            background: #f9f9fb;
+            border-radius: 8px;
+        }
+
+        .oral-session h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 0.2rem;
+        }
+
+        .oral-session .oral-theme {
+            font-size: 0.84rem;
+            color: #888;
+            margin-bottom: 0.6rem;
+        }
+
+        .oral-session ul {
+            margin: 0 0 0 1.25rem;
+        }
+
+        .oral-session li {
+            font-size: 0.92rem;
+            color: #444;
+            margin-bottom: 0.35rem;
+        }
+
+        .paper-id {
+            color: #1565c0;
+            font-weight: 600;
+            margin-right: 0.3rem;
+        }
+
         /* Speakers & Organizers Grid */
         .people-grid {
             display: flex;
@@ -416,8 +453,9 @@
     <div class="hero-overlay"></div>
     <div class="hero-content">
         <h1>NeurIPS 2026 Workshop on<br>Continual Learning in the Era of<br>Foundation Models and Embodied Agents</h1>
-        <p class="meta">December 11–12, 2026 &middot; Sydney, Australia &middot; In-person</p>
-        <p class="contact">Contact: <a href="mailto:yujie.feng@connect.polyu.hk">yujie.feng@connect.polyu.hk</a></p>
+        <p class="meta">December 12, 2026 &middot; Sydney, Australia &middot; In-person</p>
+        <p class="contact">General inquiries: <a href="mailto:xiao-ming.wu@polyu.edu.hk">xiao-ming.wu@polyu.edu.hk</a></p>
+        <p class="contact">Submissions &amp; paper status: <a href="mailto:yujie.feng@connect.polyu.hk">yujie.feng@connect.polyu.hk</a></p>
     </div>
 </div>
 
@@ -427,6 +465,9 @@
     <!-- News -->
     <section id="news">
         <h2>News</h2>
+        <div class="news-item">
+            <span class="news-date">[2026/11]</span> <strong>Oral presentation decisions are out!</strong> Check the <a href="#schedule">schedule</a> for the list of contributed orals. See you in Sydney!
+        </div>
         <div class="news-item">
             <span class="news-date">[2026/08]</span> <strong>Deadline extended!</strong> Due to high demand, the submission deadline has been extended to <strong>September 7, 2026 (AoE)</strong>.
         </div>
@@ -493,7 +534,7 @@
             </tr>
             <tr>
                 <td>Workshop Date</td>
-                <td>December 11–12, 2026</td>
+                <td>December 12, 2026</td>
             </tr>
         </table>
     </section>
@@ -501,7 +542,7 @@
     <!-- Schedule -->
     <section id="schedule">
         <h2>Schedule</h2>
-        <p>Tentative one-day schedule. Morning session focuses on continual learning for foundation models; afternoon session focuses on embodied agents and robotics.</p>
+        <p>One-day schedule (tentative, subject to minor changes).</p>
 
         <table class="schedule-table">
             <thead>
@@ -511,51 +552,49 @@
                 </tr>
             </thead>
             <tbody>
-                <tr class="session-header"><td colspan="2">Morning: Foundation Models</td></tr>
-                <tr><td>08:30–08:40</td><td>Opening Remarks</td></tr>
-                <tr><td>08:40–09:10</td><td>Invited Talk 1</td></tr>
-                <tr><td>09:10–09:40</td><td>Invited Talk 2</td></tr>
-                <tr><td>09:40–10:10</td><td>Invited Talk 3</td></tr>
-                <tr><td>10:10–10:40</td><td>Break & Poster Session I</td></tr>
-                <tr><td>10:40–11:40</td><td>Contributed Short Orals I (5 min + 2 min Q&A)</td></tr>
-                <tr><td>11:40–12:10</td><td>Panel: Continual Learning for Foundation Models</td></tr>
-                <tr class="session-header"><td colspan="2">Afternoon: Embodied Agents</td></tr>
-                <tr><td>12:10–13:30</td><td>Lunch Break</td></tr>
-                <tr><td>13:30–14:00</td><td>Invited Talk 4</td></tr>
-                <tr><td>14:00–14:30</td><td>Invited Talk 5</td></tr>
-                <tr><td>14:30–15:00</td><td>Invited Talk 6</td></tr>
-                <tr><td>15:00–15:30</td><td>Break & Poster Session II</td></tr>
-                <tr><td>15:30–16:20</td><td>Contributed Short Orals II (5 min + 2 min Q&A)</td></tr>
-                <tr><td>16:20–16:50</td><td>Panel: Continual Learning for Embodied Agents</td></tr>
-                <tr><td>16:50–17:00</td><td>Awards & Closing Remarks</td></tr>
+                <tr><td>08:30–08:40</td><td>Opening</td></tr>
+                <tr><td>08:40–09:10</td><td>Jeff Clune &middot; Remote</td></tr>
+                <tr><td>09:10–09:40</td><td>Kianté Brantley &middot; In-person</td></tr>
+                <tr><td>09:40–10:10</td><td>Liang Zheng &middot; In-person</td></tr>
+                <tr><td>10:10–10:40</td><td>Coffee Break & Poster Session I</td></tr>
+                <tr><td>10:35–11:35</td><td><strong>4 Oral Presentations (4 × 15 min)</strong></td></tr>
+                <tr><td>12:10–13:30</td><td>Lunch</td></tr>
+                <tr><td>13:30–14:00</td><td>Adam White &middot; In-person</td></tr>
+                <tr><td>14:00–14:30</td><td>Chelsea Finn &middot; Remote</td></tr>
+                <tr><td>14:30–15:00</td><td>Fabio Ramos &middot; In-person</td></tr>
+                <tr><td>15:00–15:30</td><td>Coffee Break & Poster Session II</td></tr>
+                <tr><td>15:30–16:15</td><td><strong>3 Oral Presentations (3 × 15 min)</strong></td></tr>
+                <tr><td>16:15–16:55</td><td>Panel Discussion</td></tr>
+                <tr><td>16:55–17:00</td><td>Closing</td></tr>
             </tbody>
         </table>
+
+        <div class="oral-session">
+            <h4>Morning Oral Session</h4>
+            <div class="oral-theme">Continual Learning Mechanisms and Self-Evolving Agents</div>
+            <ul>
+                <li><span class="paper-id">#36</span>Implicit Assumptions About Tasks in Continual Learning</li>
+                <li><span class="paper-id">#107</span>Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation</li>
+                <li><span class="paper-id">#39</span>Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers</li>
+                <li><span class="paper-id">#84</span>APEX: Sustaining Exploration in Self-Evolving LLM Agents</li>
+            </ul>
+        </div>
+
+        <div class="oral-session">
+            <h4>Afternoon Oral Session</h4>
+            <div class="oral-theme">Agent Memory, Experience Reuse, and Multimodal Adaptation</div>
+            <ul>
+                <li><span class="paper-id">#96</span>Tracing the Thoughts of a Coding Agent Playing ARC-AGI-3</li>
+                <li><span class="paper-id">#47</span>PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning</li>
+                <li><span class="paper-id">#117</span>Jagged Competence, Jagged Adaptation: What In-Context Experience Reuse Adds to Frontier Multimodal Agents</li>
+            </ul>
+        </div>
     </section>
 
     <!-- Invited Speakers -->
     <section id="speakers">
         <h2>Invited Speakers</h2>
         <div class="people-grid people-grid-spk">
-            <div class="person">
-                <img src="Irina.jpeg" alt="Irina Rish">
-                <div class="name"><a href="https://sites.google.com/view/irinarish/" target="_blank">Irina Rish</a></div>
-                <div class="affiliation">Université de Montréal / Mila</div>
-            </div>
-            <div class="person">
-                <img src="Chelsea.jpeg" alt="Chelsea Finn">
-                <div class="name"><a href="https://ai.stanford.edu/~cbfinn/" target="_blank">Chelsea Finn</a></div>
-                <div class="affiliation">Stanford University</div>
-            </div>
-            <div class="person">
-                <img src="Abhishek.jpeg" alt="Abhishek Gupta">
-                <div class="name"><a href="https://abhishekunique.github.io/" target="_blank">Abhishek Gupta</a></div>
-                <div class="affiliation">University of Washington</div>
-            </div>
-            <div class="person">
-                <img src="Gido.jpeg" alt="Gido M. van de Ven">
-                <div class="name"><a href="https://gmvandeven.github.io/" target="_blank">Gido M. van de Ven</a></div>
-                <div class="affiliation">University of Groningen</div>
-            </div>
             <div class="person">
                 <img src="jeff.jpeg" alt="Jeff Clune">
                 <div class="name"><a href="http://jeffclune.com/" target="_blank">Jeff Clune</a></div>
@@ -565,6 +604,26 @@
                 <img src="Kiante.png" alt="Kianté Brantley">
                 <div class="name"><a href="https://xkianteb.github.io/" target="_blank">Kianté Brantley</a></div>
                 <div class="affiliation">Harvard University</div>
+            </div>
+            <div class="person">
+                <img src="LiangZheng.jpeg" alt="Liang Zheng">
+                <div class="name"><a href="https://scholar.google.com/citations?user=vNHqr3oAAAAJ&hl=en" target="_blank">Liang Zheng</a></div>
+                <div class="affiliation">University of Sydney</div>
+            </div>
+            <div class="person">
+                <img src="AdamWhite.jpeg" alt="Adam White">
+                <div class="name"><a href="https://adamwhite.ca/" target="_blank">Adam White</a></div>
+                <div class="affiliation">University of Alberta / Amii</div>
+            </div>
+            <div class="person">
+                <img src="Chelsea.jpeg" alt="Chelsea Finn">
+                <div class="name"><a href="https://ai.stanford.edu/~cbfinn/" target="_blank">Chelsea Finn</a></div>
+                <div class="affiliation">Stanford University</div>
+            </div>
+            <div class="person">
+                <img src="FabioRamos.jpeg" alt="Fabio Ramos">
+                <div class="name"><a href="https://fabioramos.github.io/" target="_blank">Fabio Ramos</a></div>
+                <div class="affiliation">University of Sydney / NVIDIA</div>
             </div>
         </div>
     </section>
