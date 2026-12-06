@@ -368,6 +368,75 @@
             width: 180px;
         }
 
+        /* Invited Talks */
+        .talk {
+            margin-bottom: 1.5rem;
+            padding: 1.3rem 1.4rem;
+            background: #f9f9fb;
+            border-radius: 10px;
+        }
+
+        .talk:last-child {
+            margin-bottom: 0;
+        }
+
+        .talk-head {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .talk-head img {
+            width: 76px;
+            height: 76px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fff;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+        }
+
+        .talk-name {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            line-height: 1.3;
+        }
+
+        .talk-name a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .talk-name a:hover {
+            color: #1565c0;
+        }
+
+        .talk-affil {
+            font-size: 0.85rem;
+            color: #777;
+        }
+
+        .talk-title {
+            font-size: 1.02rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            line-height: 1.55;
+            margin: 0 0 0.55rem;
+        }
+
+        .talk-title::before {
+            content: "Talk: ";
+            color: #1565c0;
+            font-weight: 700;
+        }
+
+        .talk p {
+            font-size: 0.94rem;
+            color: #444;
+            margin-bottom: 0;
+        }
+
         /* Footer */
         footer {
             border-top: 1px solid #eee;
@@ -442,6 +511,7 @@
             <li><a href="#cfp">Call for Papers</a></li>
             <li><a href="#schedule">Schedule</a></li>
             <li><a href="#speakers">Speakers</a></li>
+            <li><a href="#talks">Talks</a></li>
             <li><a href="#organizers">Organizers</a></li>
         </ul>
     </div>
@@ -631,6 +701,33 @@
                 <div class="name"><a href="https://fabioramos.github.io/" target="_blank">Fabio Ramos</a></div>
                 <div class="affiliation">University of Sydney / NVIDIA</div>
             </div>
+        </div>
+    </section>
+
+    <!-- Invited Talks -->
+    <section id="talks">
+        <h2>Invited Talks</h2>
+        <div class="talk">
+            <div class="talk-head">
+                <img src="jeff.jpeg" alt="Jeff Clune">
+                <div>
+                    <div class="talk-name"><a href="http://jeffclune.com/" target="_blank">Jeff Clune</a></div>
+                    <div class="talk-affil">University of British Columbia / Vector Institute</div>
+                </div>
+            </div>
+            <h3 class="talk-title">Recursive Self-Improvement Including Continual Learning via Open-Ended and AI-Generating Algorithms</h3>
+            <p>Foundation models (e.g. large language models) create exciting new opportunities in our longstanding quests to produce open-ended and AI-generating algorithms, wherein agents can truly keep innovating and learning forever. In this talk, I will introduce quality diversity, open-ended, and AI-generating algorithms and share some of our recent work harnessing the power of foundation models to harness the potential of these algorithms to advance AI, including the creation of recursively self-improving AI. I will cover our work including POET, OMNI (Open-endedness via Models of human Notions of Interestingness), Automatically Designing Agentic Systems (ADAS), the Darwin Gödel Machine, HyperAgents, The AI Scientist, and ALMA (Automated meta-Learning of Memory designs for Agentic systems).</p>
+        </div>
+        <div class="talk">
+            <div class="talk-head">
+                <img src="LiangZheng.jpeg" alt="Liang Zheng">
+                <div>
+                    <div class="talk-name"><a href="https://scholar.google.com/citations?user=vNHqr3oAAAAJ&hl=en" target="_blank">Liang Zheng</a></div>
+                    <div class="talk-affil">University of Sydney</div>
+                </div>
+            </div>
+            <h3 class="talk-title">Exploring capability boundaries of image generation towards self-improvement</h3>
+            <p>Frontier image generation models are impressive, but every one of them has weaknesses. In this talk, I will introduce our university research relevant to frontier model training in VAE and present GenOlympiad, a very challenging benchmark for image generation. I will discuss how we can automatically mine failure cases of frontier models using an agentic workflow and share our preliminary results in self-improving AI by iteratively identifying weaknesses and model post-training.</p>
         </div>
     </section>
 
