@@ -437,6 +437,10 @@
             margin-bottom: 0;
         }
 
+        .talk p + p {
+            margin-top: 0.7rem;
+        }
+
         /* Footer */
         footer {
             border-top: 1px solid #eee;
@@ -620,7 +624,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr><td>08:30–08:40</td><td>Opening</td></tr>
+                <tr><td>08:30–08:40</td><td>Welcome &amp; Opening Remarks</td></tr>
                 <tr><td>08:40–09:10</td><td>Invited Talk: Jeff Clune &middot; Remote</td></tr>
                 <tr><td>09:10–09:40</td><td>Invited Talk: Sherry Yang &middot; In-person</td></tr>
                 <tr><td>09:40–10:10</td><td>Invited Talk: Liang Zheng &middot; In-person</td></tr>
@@ -633,7 +637,7 @@
                 <tr><td>14:30–15:00</td><td>Invited Talk: Fabio Ramos &middot; In-person</td></tr>
                 <tr><td>15:00–15:30</td><td>Coffee Break & Poster Session II</td></tr>
                 <tr><td>15:30–16:15</td><td><strong>3 Oral Presentations (3 × 15 min)</strong></td></tr>
-                <tr><td>16:15–16:55</td><td>Panel Discussion: Kianté Brantley, Adam White, Liang Zheng, Reza Haffari</td></tr>
+                <tr><td>16:15–16:55</td><td>Panel Discussion: Kianté Brantley, Reza Haffari, Adam White, Liang Zheng</td></tr>
                 <tr><td>16:55–17:00</td><td>Closing</td></tr>
             </tbody>
         </table>
@@ -731,6 +735,18 @@
             </div>
             <h3 class="talk-title">Exploring capability boundaries of image generation towards self-improvement</h3>
             <p>Frontier image generation models are impressive, but every one of them has weaknesses. In this talk, I will introduce our university research relevant to frontier model training in VAE and present GenOlympiad, a very challenging benchmark for image generation. I will discuss how we can automatically mine failure cases of frontier models using an agentic workflow and share our preliminary results in self-improving AI by iteratively identifying weaknesses and model post-training.</p>
+        </div>
+        <div class="talk">
+            <div class="talk-head">
+                <img src="AdamWhite.jpeg" alt="Adam White">
+                <div>
+                    <div class="talk-name"><a href="https://adamwhite.ca/" target="_blank">Adam White</a></div>
+                    <div class="talk-affil">University of Alberta / Amii</div>
+                </div>
+            </div>
+            <h3 class="talk-title">Embodied, continual reinforcement learning in the real world</h3>
+            <p>Real-world control problems need agents that operate autonomously, improve in place, and learn from limited real data with limited compute. In principle, reinforcement learning is well suited to these problems. But much of academic RL research is disconnected from them. Benchmarks are fully observable, data is nearly unlimited, agents are reset when they fail, and algorithms are tuned to individual benchmarks. In this talk, I argue that deploying agents in the real world exposes why continual learning is necessary, not optional.</p>
+            <p>I describe two deployments from my lab. In water treatment, an RL agent works with plant operators and continually adjusts chemical dosing setpoints. The process changes all the time, as sensors are cleaned, equipment is recalibrated, and systems are shut off. Defining actions as offsets from the operator's dose keeps the process transparent and safer. In space weather prediction, a light-weight online system, designed to run on board a satellite with limited memory and compute, learns from 25 years of satellite data in a single pass. It must adapt continually across solar cycles that differ greatly, and it issues geomagnetic storm alerts with better lead time than NOAA. In both cases, continual learning and state construction were essential, and these lessons feed directly back into fundamental RL research.</p>
         </div>
         <div class="talk">
             <div class="talk-head">
